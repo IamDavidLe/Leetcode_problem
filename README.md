@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 343 solved — 135 Easy · 187 Medium · 21 Hard
+**Public stats:** 345 solved — 135 Easy · 188 Medium · 22 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 329**
+**Solutions in this repository: 331**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -277,6 +277,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Unknown | Python |
 | 2022 | [Convert 1d Array Into 2d Array](LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Unknown | Python |
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
+| 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
 | 2089 | [Find Target Indices After Sorting Array](LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Unknown | Python |
 | 2124 | [Check If All as Appears Before All Bs](LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Unknown | Python |
 | 2144 | [Minimum Cost of Buying Candies With Discount](LeetCode/Easy/2144-minimum-cost-of-buying-candies-with-discount/) | Unknown | Python |
@@ -308,6 +309,7 @@
 | 3483 | [Unique 3 Digit Even Numbers](LeetCode/Easy/3483-unique-3-digit-even-numbers/) | Easy | Python |
 | 3498 | [Reverse Degree of a String](LeetCode/Easy/3498-reverse-degree-of-a-string/) | Unknown | Python |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Unknown | Python |
+| 3517 | [Smallest Palindromic Rearrangement I](LeetCode/Medium/3517-smallest-palindromic-rearrangement-i/) | Unknown | Python |
 | 3524 | [Find X Value of Array I](LeetCode/Medium/3524-find-x-value-of-array-i/) | Unknown | Python |
 | 3525 | [Find X Value of Array Ii](LeetCode/Hard/3525-find-x-value-of-array-ii/) | Unknown | Python |
 | 3536 | [Maximum Product of Two Digits](LeetCode/Easy/3536-maximum-product-of-two-digits/) | Unknown | Python |
