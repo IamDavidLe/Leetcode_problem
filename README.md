@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 345 solved — 135 Easy · 188 Medium · 22 Hard
+**Public stats:** 349 solved — 135 Easy · 192 Medium · 22 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 331**
+**Solutions in this repository: 334**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -244,6 +244,7 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/) | Unknown | Python |
 | 1160 | [Find Words That Can Be Formed by Characters](LeetCode/Easy/1160-find-words-that-can-be-formed-by-characters/) | Unknown | Python |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](LeetCode/Medium/1190-reverse-substrings-between-each-pair-of-parentheses/) | Unknown | Python |
+| 1201 | [Ugly Number Iii](LeetCode/Medium/1201-ugly-number-iii/) | Unknown | Python |
 | 1221 | [Split a String in Balanced Strings](LeetCode/Easy/1221-split-a-string-in-balanced-strings/) | Unknown | Python |
 | 1254 | [Number of Closed Islands](LeetCode/Medium/1254-number-of-closed-islands/) | Unknown | Python |
 | 1267 | [Count Servers That Communicate](1267-count-servers-that-communicate/) | Unknown | Python |
@@ -252,6 +253,7 @@
 | 1299 | [Replace Elements With Greatest Element on Right Side](LeetCode/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Unknown | Python |
 | 1331 | [Rank Transform of an Array](LeetCode/Easy/1331-rank-transform-of-an-array/) | Unknown | Python |
 | 1352 | [Product of the Last K Numbers](LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Unknown | Python |
+| 1357 | [Apply Discount Every N Orders](LeetCode/Medium/1357-apply-discount-every-n-orders/) | Unknown | Python |
 | 1358 | [Number of Substrings Containing All Three Characters](LeetCode/Medium/1358-number-of-substrings-containing-all-three-characters/) | Unknown | Python |
 | 1366 | [Rank Teams by Votes](LeetCode/Medium/1366-rank-teams-by-votes/) | Unknown | Python |
 | 1370 | [Increasing Decreasing String](LeetCode/Easy/1370-increasing-decreasing-string/) | Unknown | Python |
@@ -295,6 +297,7 @@
 | 2913 | [Subarrays Distinct Element Sum of Squares I](LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Unknown | Python |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Unknown | Python |
 | 2916 | [Subarrays Distinct Element Sum of Squares Ii](LeetCode/Hard/2916-subarrays-distinct-element-sum-of-squares-ii/) | Unknown | Python |
+| 3014 | [Minimum Number of Pushes to Type Word I](LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Unknown | Python |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Unknown | Python |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Unknown | Python |
 | 3150 | [Shortest and Lexicographically Smallest Beautiful String](LeetCode/Medium/3150-shortest-and-lexicographically-smallest-beautiful-string/) | Medium | Python |
