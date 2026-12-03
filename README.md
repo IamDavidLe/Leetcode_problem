@@ -1098,6 +1098,7 @@ git push
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -1119,6 +1120,7 @@ git push
 | [0515-find-largest-value-in-each-tree-row](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -1394,6 +1396,7 @@ git push
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Least Common Multiple
 | Problem Name | Difficulty |
@@ -1403,4 +1406,12 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
