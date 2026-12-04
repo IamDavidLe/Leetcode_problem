@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 353 solved — 137 Easy · 194 Medium · 22 Hard
+**Public stats:** 355 solved — 138 Easy · 194 Medium · 23 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 338**
+**Solutions in this repository: 340**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -247,6 +247,7 @@
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](LeetCode/Medium/1190-reverse-substrings-between-each-pair-of-parentheses/) | Unknown | Python |
 | 1201 | [Ugly Number Iii](LeetCode/Medium/1201-ugly-number-iii/) | Unknown | Python |
 | 1202 | [Smallest String With Swaps](LeetCode/Medium/1202-smallest-string-with-swaps/) | Unknown | Python |
+| 1203 | [Sort Items by Groups Respecting Dependencies](LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Unknown | Python |
 | 1221 | [Split a String in Balanced Strings](LeetCode/Easy/1221-split-a-string-in-balanced-strings/) | Unknown | Python |
 | 1254 | [Number of Closed Islands](LeetCode/Medium/1254-number-of-closed-islands/) | Unknown | Python |
 | 1267 | [Count Servers That Communicate](1267-count-servers-that-communicate/) | Unknown | Python |
@@ -341,6 +342,7 @@
 | 3875 | [Construct Uniform Parity Array I](LeetCode/Easy/3875-construct-uniform-parity-array-i/) | Easy | Python |
 | 3876 | [Construct Uniform Parity Array Ii](LeetCode/Medium/3876-construct-uniform-parity-array-ii/) | Medium | Python |
 | 3882 | [Minimum Xor Path in a Grid](LeetCode/Medium/3882-minimum-xor-path-in-a-grid/) | Unknown | Python |
+| 3884 | [First Matching Character From Both Ends](LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Unknown | Python |
 | 3886 | [Sum of Sortable Integers](LeetCode/Hard/3886-sum-of-sortable-integers/) | Unknown | Python |
 | 3903 | [Smallest Stable Index I](LeetCode/Easy/3903-smallest-stable-index-i/) | Easy | Python |
 | 3904 | [Smallest Stable Index Ii](LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium | Python |

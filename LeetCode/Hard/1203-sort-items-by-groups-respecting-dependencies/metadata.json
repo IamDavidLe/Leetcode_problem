@@ -1,0 +1,8 @@
+{
+  "problem_number": 1203,
+  "title": "Sort Items by Groups Respecting Dependencies",
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "difficulty": "Unknown",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/"
+}
