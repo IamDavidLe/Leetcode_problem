@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 355 solved — 138 Easy · 194 Medium · 23 Hard
+**Public stats:** 356 solved — 138 Easy · 195 Medium · 23 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 340**
+**Solutions in this repository: 341**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -323,6 +323,7 @@
 | 3536 | [Maximum Product of Two Digits](LeetCode/Easy/3536-maximum-product-of-two-digits/) | Unknown | Python |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Unknown | Python |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](LeetCode/Medium/3551-minimum-swaps-to-sort-by-digit-sum/) | Unknown | Python |
+| 3561 | [Resulting String After Adjacent Removals](LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Unknown | Python |
 | 3619 | [Count Islands With Total Value Divisible by K](LeetCode/Medium/3619-count-islands-with-total-value-divisible-by-k/) | Unknown | Python |
 | 3622 | [Check Divisibility by Digit Sum and Product](LeetCode/Easy/3622-check-divisibility-by-digit-sum-and-product/) | Unknown | Python |
 | 3644 | [Maximum K to Sort a Permutation](LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Unknown | Python |
