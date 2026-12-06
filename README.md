@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 358 solved — 138 Easy · 196 Medium · 24 Hard
+**Public stats:** 360 solved — 139 Easy · 197 Medium · 24 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 343**
+**Solutions in this repository: 344**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -235,6 +235,7 @@
 | 946 | [Validate Stack Sequences](LeetCode/Medium/0946-validate-stack-sequences/) | Unknown | Python |
 | 962 | [Maximum Width Ramp](LeetCode/Medium/0962-maximum-width-ramp/) | Unknown | Python |
 | 970 | [Powerful Integers](LeetCode/Medium/0970-powerful-integers/) | Unknown | Python |
+| 973 | [K Closest Points to Origin](LeetCode/Medium/0973-k-closest-points-to-origin/) | Unknown | Python |
 | 1003 | [Check If Word Is Valid After Substitutions](LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Unknown | Python |
 | 1021 | [Remove Outermost Parentheses](LeetCode/Easy/1021-remove-outermost-parentheses/) | Unknown | Python |
 | 1025 | [Divisor Game](LeetCode/Easy/1025-divisor-game/) | Unknown | Python |
