@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 360 solved — 139 Easy · 197 Medium · 24 Hard
+**Public stats:** 361 solved — 139 Easy · 198 Medium · 24 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 344**
+**Solutions in this repository: 345**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -286,6 +286,7 @@
 | 2022 | [Convert 1d Array Into 2d Array](LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Unknown | Python |
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
 | 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Unknown | Python |
 | 2089 | [Find Target Indices After Sorting Array](LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Unknown | Python |
 | 2091 | [Removing Minimum and Maximum From Array](LeetCode/Medium/2091-removing-minimum-and-maximum-from-array/) | Unknown | Python |
 | 2097 | [Valid Arrangement of Pairs](LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Unknown | Python |
