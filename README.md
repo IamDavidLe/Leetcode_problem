@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 361 solved — 139 Easy · 198 Medium · 24 Hard
+**Public stats:** 363 solved — 140 Easy · 199 Medium · 24 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 345**
+**Solutions in this repository: 347**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -239,6 +239,7 @@
 | 1003 | [Check If Word Is Valid After Substitutions](LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Unknown | Python |
 | 1021 | [Remove Outermost Parentheses](LeetCode/Easy/1021-remove-outermost-parentheses/) | Unknown | Python |
 | 1025 | [Divisor Game](LeetCode/Easy/1025-divisor-game/) | Unknown | Python |
+| 1054 | [Distant Barcodes](LeetCode/Medium/1054-distant-barcodes/) | Unknown | Python |
 | 1072 | [Flip Columns For Maximum Number Of Equal Rows](LeetCode/Medium/1072-flip-columns-for-maximum-number-of-equal-rows/) | Medium | Python |
 | 1081 | [Smallest Subsequence of Distinct Characters](LeetCode/Medium/1081-smallest-subsequence-of-distinct-characters/) | Unknown | Python |
 | 1094 | [Car Pooling](LeetCode/Medium/1094-car-pooling/) | Unknown | Python |
@@ -257,6 +258,7 @@
 | 1291 | [Sequential Digits](LeetCode/Medium/1291-sequential-digits/) | Unknown | Python |
 | 1299 | [Replace Elements With Greatest Element on Right Side](LeetCode/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Unknown | Python |
 | 1331 | [Rank Transform of an Array](LeetCode/Easy/1331-rank-transform-of-an-array/) | Unknown | Python |
+| 1337 | [The K Weakest Rows in a Matrix](LeetCode/Easy/1337-the-k-weakest-rows-in-a-matrix/) | Unknown | Python |
 | 1352 | [Product of the Last K Numbers](LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Unknown | Python |
 | 1357 | [Apply Discount Every N Orders](LeetCode/Medium/1357-apply-discount-every-n-orders/) | Unknown | Python |
 | 1358 | [Number of Substrings Containing All Three Characters](LeetCode/Medium/1358-number-of-substrings-containing-all-three-characters/) | Unknown | Python |
