@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 365 solved — 140 Easy · 200 Medium · 25 Hard
+**Public stats:** 366 solved — 140 Easy · 201 Medium · 25 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 349**
+**Solutions in this repository: 350**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -298,6 +298,7 @@
 | 2256 | [Minimum Average Difference](LeetCode/Medium/2256-minimum-average-difference/) | Unknown | Python |
 | 2265 | [Count Nodes Equal To Average Of Subtree](LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium | Python |
 | 2267 | [Check If There Is a Valid Parentheses String Path](LeetCode/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Unknown | Python |
+| 2295 | [Replace Elements in an Array](LeetCode/Medium/2295-replace-elements-in-an-array/) | Unknown | Python |
 | 2301 | [Match Substring After Replacement](LeetCode/Hard/2301-match-substring-after-replacement/) | Unknown | Python |
 | 2333 | [Minimum Sum of Squared Difference](LeetCode/Medium/2333-minimum-sum-of-squared-difference/) | Unknown | Python |
 | 2409 | [Count Days Spent Together](LeetCode/Easy/2409-count-days-spent-together/) | Unknown | Python |
