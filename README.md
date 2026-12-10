@@ -447,6 +447,7 @@ git push
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0463-island-perimeter/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0491-non-decreasing-subsequences/) | Medium |
 | [0496-next-greater-element-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0500-keyboard-row/) | Easy |
@@ -695,6 +696,7 @@ git push
 | [0392-is-subsequence](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0392-is-subsequence/) | Easy |
 | [0413-arithmetic-slices](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0413-arithmetic-slices/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0435-non-overlapping-intervals/) | Medium |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0509-fibonacci-number/) | Easy |
 | [0583-delete-operation-for-two-strings](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Medium |
@@ -772,6 +774,7 @@ git push
 | [0447-number-of-boomerangs](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0447-number-of-boomerangs/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
 | [0836-rectangle-overlap](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0836-rectangle-overlap/) | Easy |
@@ -1320,6 +1323,7 @@ git push
 | ------- | ------- |
 | [0050-powx-n](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0509-fibonacci-number/) | Easy |
 ## Euler's Totient Function
 | Problem Name | Difficulty |
@@ -1413,6 +1417,7 @@ git push
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 | [1025-divisor-game](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 ## Impartial Game
 | Problem Name | Difficulty |
@@ -1460,4 +1465,12 @@ git push
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0973-k-closest-points-to-origin/) | Medium |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0486-predict-the-winner](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0486-predict-the-winner/) | Medium |
 <!---LeetCode Topics End-->
