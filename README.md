@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 366 solved — 140 Easy · 201 Medium · 25 Hard
+**Public stats:** 371 solved — 142 Easy · 204 Medium · 25 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 350**
+**Solutions in this repository: 355**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -182,6 +182,7 @@
 | 462 | [Minimum Moves to Equal Array Elements Ii](LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Unknown | Python |
 | 463 | [Island Perimeter](LeetCode/Easy/0463-island-perimeter/) | Unknown | Python |
 | 485 | [Max Consecutive Ones](LeetCode/Easy/0485-max-consecutive-ones/) | Unknown | Python |
+| 486 | [Predict the Winner](0486-predict-the-winner/) | Unknown | Python |
 | 491 | [Non Decreasing Subsequences](LeetCode/Medium/0491-non-decreasing-subsequences/) | Unknown | Python |
 | 496 | [Next Greater Element I](LeetCode/Easy/0496-next-greater-element-i/) | Unknown | Python |
 | 500 | [Keyboard Row](LeetCode/Easy/0500-keyboard-row/) | Unknown | Python |
@@ -311,8 +312,11 @@
 | 2913 | [Subarrays Distinct Element Sum of Squares I](LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Unknown | Python |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Unknown | Python |
 | 2916 | [Subarrays Distinct Element Sum of Squares Ii](LeetCode/Hard/2916-subarrays-distinct-element-sum-of-squares-ii/) | Unknown | Python |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Unknown | Python |
+| 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Unknown | Python |
 | 3014 | [Minimum Number of Pushes to Type Word I](LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Unknown | Python |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Unknown | Python |
+| 3090 | [Maximum Length Substring With Two Occurrences](LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences/) | Unknown | Python |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Unknown | Python |
 | 3150 | [Shortest and Lexicographically Smallest Beautiful String](LeetCode/Medium/3150-shortest-and-lexicographically-smallest-beautiful-string/) | Medium | Python |
 | 3331 | [Find Subtree Sizes After Changes](LeetCode/Medium/3331-find-subtree-sizes-after-changes/) | Unknown | Python |
@@ -361,6 +365,7 @@
 | 3946 | [Maximum Number of Items From Sale I](LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Unknown | Python |
 | 3963 | [Create Grid With Exactly One Path](LeetCode/Easy/3963-create-grid-with-exactly-one-path/) | Unknown | Python |
 | 3970 | [Shortest Path With at Most K Consecutive Identical Characters](LeetCode/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Unknown | Python |
+| 3983 | [Subsequence After One Replacement](LeetCode/Medium/3983-subsequence-after-one-replacement/) | Unknown | Python |
 | 4080 | [Smallest Missing Multiple of K](LeetCode/Easy/4080-smallest-missing-multiple-of-k/) | Easy | Python |
 
 <!-- leetcode-progress:end -->
