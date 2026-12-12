@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 371 solved — 142 Easy · 204 Medium · 25 Hard
+**Public stats:** 373 solved — 142 Easy · 206 Medium · 25 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 355**
+**Solutions in this repository: 357**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -238,6 +238,7 @@
 | 970 | [Powerful Integers](LeetCode/Medium/0970-powerful-integers/) | Unknown | Python |
 | 973 | [K Closest Points to Origin](LeetCode/Medium/0973-k-closest-points-to-origin/) | Unknown | Python |
 | 1003 | [Check If Word Is Valid After Substitutions](LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Unknown | Python |
+| 1004 | [Max Consecutive Ones Iii](1004-max-consecutive-ones-iii/) | Unknown | Python |
 | 1021 | [Remove Outermost Parentheses](LeetCode/Easy/1021-remove-outermost-parentheses/) | Unknown | Python |
 | 1025 | [Divisor Game](LeetCode/Easy/1025-divisor-game/) | Unknown | Python |
 | 1054 | [Distant Barcodes](LeetCode/Medium/1054-distant-barcodes/) | Unknown | Python |
@@ -346,6 +347,7 @@
 | 3723 | [Maximize Sum of Squares of Digits](LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Unknown | Python |
 | 3727 | [Maximum Alternating Sum of Squares](LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Unknown | Python |
 | 3731 | [Find Missing Elements](LeetCode/Easy/3731-find-missing-elements/) | Unknown | Python |
+| 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | Unknown | Python |
 | 3736 | [Minimum Moves to Equal Array Elements Iii](LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Unknown | Python |
 | 3754 | [Concatenate Non Zero Digits and Multiply by Sum I](LeetCode/Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Unknown | Python |
 | 3841 | [Palindromic Path Queries in a Tree](LeetCode/Hard/3841-palindromic-path-queries-in-a-tree/) | Unknown | Python |
