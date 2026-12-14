@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 373 solved — 142 Easy · 206 Medium · 25 Hard
+**Public stats:** 377 solved — 145 Easy · 206 Medium · 26 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 357**
+**Solutions in this repository: 361**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -247,8 +247,10 @@
 | 1094 | [Car Pooling](LeetCode/Medium/1094-car-pooling/) | Unknown | Python |
 | 1096 | [Brace Expansion Ii](LeetCode/Hard/1096-brace-expansion-ii/) | Unknown | Python |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](LeetCode/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Unknown | Python |
+| 1128 | [Number of Equivalent Domino Pairs](1128-number-of-equivalent-domino-pairs/) | Unknown | Python |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/) | Unknown | Python |
 | 1160 | [Find Words That Can Be Formed by Characters](LeetCode/Easy/1160-find-words-that-can-be-formed-by-characters/) | Unknown | Python |
+| 1189 | [Maximum Number of Balloons](1189-maximum-number-of-balloons/) | Unknown | Python |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](LeetCode/Medium/1190-reverse-substrings-between-each-pair-of-parentheses/) | Unknown | Python |
 | 1201 | [Ugly Number Iii](LeetCode/Medium/1201-ugly-number-iii/) | Unknown | Python |
 | 1202 | [Smallest String With Swaps](LeetCode/Medium/1202-smallest-string-with-swaps/) | Unknown | Python |
@@ -282,6 +284,7 @@
 | 1658 | [Minimum Operations to Reduce X to Zero](LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Unknown | Python |
 | 1768 | [Merge Strings Alternately](LeetCode/Easy/1768-merge-strings-alternately/) | Unknown | Python |
 | 1807 | [Evaluate the Bracket Pairs of a String](LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Unknown | Python |
+| 1844 | [Replace All Digits With Characters](1844-replace-all-digits-with-characters/) | Unknown | Python |
 | 1846 | [Maximum Element After Decreasing and Rearranging](LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Unknown | Python |
 | 1882 | [Process Tasks Using Servers](1882-process-tasks-using-servers/) | Unknown | Python |
 | 1957 | [Delete Characters to Make Fancy String](1957-delete-characters-to-make-fancy-string/) | Unknown | Python |
@@ -291,6 +294,7 @@
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
 | 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Unknown | Python |
+| 2088 | [Count Fertile Pyramids in a Land](LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Unknown | Python |
 | 2089 | [Find Target Indices After Sorting Array](LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Unknown | Python |
 | 2091 | [Removing Minimum and Maximum From Array](LeetCode/Medium/2091-removing-minimum-and-maximum-from-array/) | Unknown | Python |
 | 2097 | [Valid Arrangement of Pairs](LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Unknown | Python |
