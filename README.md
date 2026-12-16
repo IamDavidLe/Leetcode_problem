@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 377 solved — 145 Easy · 206 Medium · 26 Hard
+**Public stats:** 378 solved — 145 Easy · 207 Medium · 26 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 361**
+**Solutions in this repository: 362**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -290,6 +290,7 @@
 | 1957 | [Delete Characters to Make Fancy String](1957-delete-characters-to-make-fancy-string/) | Unknown | Python |
 | 1967 | [Number of Strings That Appear as Substrings in Word](LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Unknown | Python |
 | 1979 | [Find Greatest Common Divisor of Array](LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Unknown | Python |
+| 1992 | [Find All Groups of Farmland](LeetCode/Medium/1992-find-all-groups-of-farmland/) | Unknown | Python |
 | 2022 | [Convert 1d Array Into 2d Array](LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Unknown | Python |
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
 | 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
