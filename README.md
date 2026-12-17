@@ -814,6 +814,7 @@ git push
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [0970-powerful-integers](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0970-powerful-integers/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0973-k-closest-points-to-origin/) | Medium |
+| [1006-clumsy-factorial](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1006-clumsy-factorial/) | Medium |
 | [1025-divisor-game](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
@@ -985,6 +986,7 @@ git push
 | [0566-reshape-the-matrix](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0566-reshape-the-matrix/) | Easy |
 | [0844-backspace-string-compare](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0844-backspace-string-compare/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
+| [1006-clumsy-factorial](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1006-clumsy-factorial/) | Medium |
 | [1094-car-pooling](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1094-car-pooling/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -1169,6 +1171,7 @@ git push
 | [0946-validate-stack-sequences](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
 | [0962-maximum-width-ramp](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0962-maximum-width-ramp/) | Medium |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Medium |
+| [1006-clumsy-factorial](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1006-clumsy-factorial/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1096-brace-expansion-ii/) | Hard |
