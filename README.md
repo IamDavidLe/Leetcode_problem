@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 381 solved — 145 Easy · 210 Medium · 26 Hard
+**Public stats:** 385 solved — 146 Easy · 212 Medium · 27 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 364**
+**Solutions in this repository: 368**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -241,8 +241,10 @@
 | 973 | [K Closest Points to Origin](LeetCode/Medium/0973-k-closest-points-to-origin/) | Unknown | Python |
 | 1003 | [Check If Word Is Valid After Substitutions](LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Unknown | Python |
 | 1004 | [Max Consecutive Ones Iii](1004-max-consecutive-ones-iii/) | Unknown | Python |
+| 1006 | [Clumsy Factorial](LeetCode/Medium/1006-clumsy-factorial/) | Unknown | Python |
 | 1021 | [Remove Outermost Parentheses](LeetCode/Easy/1021-remove-outermost-parentheses/) | Unknown | Python |
 | 1025 | [Divisor Game](LeetCode/Easy/1025-divisor-game/) | Unknown | Python |
+| 1047 | [Remove All Adjacent Duplicates in String](LeetCode/Easy/1047-remove-all-adjacent-duplicates-in-string/) | Unknown | Python |
 | 1054 | [Distant Barcodes](LeetCode/Medium/1054-distant-barcodes/) | Unknown | Python |
 | 1072 | [Flip Columns For Maximum Number Of Equal Rows](LeetCode/Medium/1072-flip-columns-for-maximum-number-of-equal-rows/) | Medium | Python |
 | 1081 | [Smallest Subsequence of Distinct Characters](LeetCode/Medium/1081-smallest-subsequence-of-distinct-characters/) | Unknown | Python |
@@ -337,6 +339,7 @@
 | 3420 | [Count Non Decreasing Subarrays After K Operations](LeetCode/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Unknown | Python |
 | 3483 | [Unique 3 Digit Even Numbers](LeetCode/Easy/3483-unique-3-digit-even-numbers/) | Easy | Python |
 | 3498 | [Reverse Degree of a String](LeetCode/Easy/3498-reverse-degree-of-a-string/) | Unknown | Python |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](LeetCode/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Unknown | Python |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Unknown | Python |
 | 3517 | [Smallest Palindromic Rearrangement I](LeetCode/Medium/3517-smallest-palindromic-rearrangement-i/) | Unknown | Python |
 | 3524 | [Find X Value of Array I](LeetCode/Medium/3524-find-x-value-of-array-i/) | Unknown | Python |
@@ -362,6 +365,7 @@
 | 3863 | [Minimum Operations to Sort a String](LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Unknown | Python |
 | 3870 | [Count Commas In Range](LeetCode/Easy/3870-count-commas-in-range/) | Easy | Python |
 | 3871 | [Count Commas In Range Ii](LeetCode/Medium/3871-count-commas-in-range-ii/) | Medium | Python |
+| 3872 | [Longest Arithmetic Sequence After Changing at Most One Element](LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Unknown | Python |
 | 3875 | [Construct Uniform Parity Array I](LeetCode/Easy/3875-construct-uniform-parity-array-i/) | Easy | Python |
 | 3876 | [Construct Uniform Parity Array Ii](LeetCode/Medium/3876-construct-uniform-parity-array-ii/) | Medium | Python |
 | 3882 | [Minimum Xor Path in a Grid](LeetCode/Medium/3882-minimum-xor-path-in-a-grid/) | Unknown | Python |

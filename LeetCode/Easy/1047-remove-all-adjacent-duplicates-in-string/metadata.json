@@ -1,0 +1,8 @@
+{
+  "problem_number": 1047,
+  "title": "Remove All Adjacent Duplicates in String",
+  "slug": "remove-all-adjacent-duplicates-in-string",
+  "difficulty": "Unknown",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/"
+}
