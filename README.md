@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 385 solved — 146 Easy · 212 Medium · 27 Hard
+**Public stats:** 389 solved — 150 Easy · 212 Medium · 27 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 368**
+**Solutions in this repository: 371**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -162,8 +162,10 @@
 | 392 | [Is Subsequence](LeetCode/Easy/0392-is-subsequence/) | Unknown | Python |
 | 406 | [Queue Reconstruction by Height](LeetCode/Medium/0406-queue-reconstruction-by-height/) | Unknown | Python |
 | 409 | [Longest Palindrome](LeetCode/Easy/0409-longest-palindrome/) | Unknown | Python |
+| 412 | [Fizz Buzz](LeetCode/Easy/0412-fizz-buzz/) | Unknown | Python |
 | 413 | [Arithmetic Slices](LeetCode/Medium/0413-arithmetic-slices/) | Unknown | Python |
 | 414 | [Third Maximum Number](LeetCode/Easy/0414-third-maximum-number/) | Unknown | Python |
+| 415 | [Add Strings](LeetCode/Easy/0415-add-strings/) | Unknown | Python |
 | 416 | [Partition Equal Subset Sum](LeetCode/Medium/0416-partition-equal-subset-sum/) | Medium | Python |
 | 417 | [Pacific Atlantic Water Flow](LeetCode/Medium/0417-pacific-atlantic-water-flow/) | Unknown | Python |
 | 424 | [Longest Repeating Character Replacement](LeetCode/Medium/0424-longest-repeating-character-replacement/) | Unknown | Python |
@@ -292,6 +294,7 @@
 | 1846 | [Maximum Element After Decreasing and Rearranging](LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Unknown | Python |
 | 1882 | [Process Tasks Using Servers](1882-process-tasks-using-servers/) | Unknown | Python |
 | 1957 | [Delete Characters to Make Fancy String](1957-delete-characters-to-make-fancy-string/) | Unknown | Python |
+| 1961 | [Check If String Is a Prefix of Array](LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Unknown | Python |
 | 1967 | [Number of Strings That Appear as Substrings in Word](LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Unknown | Python |
 | 1979 | [Find Greatest Common Divisor of Array](LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Unknown | Python |
 | 1992 | [Find All Groups of Farmland](LeetCode/Medium/1992-find-all-groups-of-farmland/) | Unknown | Python |
