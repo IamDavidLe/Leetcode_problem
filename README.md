@@ -524,6 +524,7 @@ git push
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
@@ -617,6 +618,7 @@ git push
 | [0962-maximum-width-ramp](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0962-maximum-width-ramp/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
@@ -698,6 +700,7 @@ git push
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
