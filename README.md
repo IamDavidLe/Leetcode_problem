@@ -4,7 +4,7 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 389 solved — 150 Easy · 212 Medium · 27 Hard
+**Public stats:** 390 solved — 150 Easy · 213 Medium · 27 Hard
 
 ## Repository Progress
 
