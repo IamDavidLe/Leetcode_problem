@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 390 solved — 150 Easy · 213 Medium · 27 Hard
+**Public stats:** 393 solved — 150 Easy · 215 Medium · 28 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 371**
+**Solutions in this repository: 373**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -213,6 +213,7 @@
 | 692 | [Top K Frequent Words](LeetCode/Medium/0692-top-k-frequent-words/) | Unknown | Python |
 | 697 | [Degree of an Array](LeetCode/Easy/0697-degree-of-an-array/) | Unknown | Python |
 | 704 | [Binary Search](LeetCode/Easy/0704-binary-search/) | Unknown | Python |
+| 739 | [Daily Temperatures](LeetCode/Medium/0739-daily-temperatures/) | Unknown | Python |
 | 744 | [Find Smallest Letter Greater Than Target](LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Unknown | Python |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Unknown | Python |
 | 767 | [Reorganize String](LeetCode/Medium/0767-reorganize-string/) | Unknown | Python |
@@ -300,6 +301,7 @@
 | 1992 | [Find All Groups of Farmland](LeetCode/Medium/1992-find-all-groups-of-farmland/) | Unknown | Python |
 | 2022 | [Convert 1d Array Into 2d Array](LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Unknown | Python |
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
+| 2060 | [Check If an Original String Exists Given Two Encoded Strings](LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Unknown | Python |
 | 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Unknown | Python |
 | 2088 | [Count Fertile Pyramids in a Land](LeetCode/Hard/2088-count-fertile-pyramids-in-a-land/) | Unknown | Python |
