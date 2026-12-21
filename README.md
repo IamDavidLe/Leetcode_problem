@@ -490,6 +490,7 @@ git push
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0697-degree-of-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0697-degree-of-an-array/) | Easy |
 | [0704-binary-search](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -579,6 +580,7 @@ git push
 | [0238-product-of-array-except-self](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0238-product-of-array-except-self/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
+| [0724-find-pivot-index](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1094-car-pooling](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1094-car-pooling/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
