@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 393 solved — 150 Easy · 215 Medium · 28 Hard
+**Public stats:** 396 solved — 152 Easy · 216 Medium · 28 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 373**
+**Solutions in this repository: 375**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -213,6 +213,7 @@
 | 692 | [Top K Frequent Words](LeetCode/Medium/0692-top-k-frequent-words/) | Unknown | Python |
 | 697 | [Degree of an Array](LeetCode/Easy/0697-degree-of-an-array/) | Unknown | Python |
 | 704 | [Binary Search](LeetCode/Easy/0704-binary-search/) | Unknown | Python |
+| 724 | [Find Pivot Index](LeetCode/Easy/0724-find-pivot-index/) | Unknown | Python |
 | 739 | [Daily Temperatures](LeetCode/Medium/0739-daily-temperatures/) | Unknown | Python |
 | 744 | [Find Smallest Letter Greater Than Target](LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Unknown | Python |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Unknown | Python |
@@ -350,6 +351,7 @@
 | 3524 | [Find X Value of Array I](LeetCode/Medium/3524-find-x-value-of-array-i/) | Unknown | Python |
 | 3525 | [Find X Value of Array Ii](LeetCode/Hard/3525-find-x-value-of-array-ii/) | Unknown | Python |
 | 3536 | [Maximum Product of Two Digits](LeetCode/Easy/3536-maximum-product-of-two-digits/) | Unknown | Python |
+| 3545 | [Minimum Deletions for at Most K Distinct Characters](LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Unknown | Python |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Unknown | Python |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](LeetCode/Medium/3551-minimum-swaps-to-sort-by-digit-sum/) | Unknown | Python |
 | 3561 | [Resulting String After Adjacent Removals](LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Unknown | Python |

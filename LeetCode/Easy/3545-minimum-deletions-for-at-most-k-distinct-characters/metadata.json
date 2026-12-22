@@ -1,0 +1,8 @@
+{
+  "problem_number": 3545,
+  "title": "Minimum Deletions for at Most K Distinct Characters",
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "difficulty": "Unknown",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/"
+}
