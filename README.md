@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 396 solved — 152 Easy · 216 Medium · 28 Hard
+**Public stats:** 398 solved — 152 Easy · 218 Medium · 28 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 375**
+**Solutions in this repository: 377**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -243,6 +243,7 @@
 | 962 | [Maximum Width Ramp](LeetCode/Medium/0962-maximum-width-ramp/) | Unknown | Python |
 | 970 | [Powerful Integers](LeetCode/Medium/0970-powerful-integers/) | Unknown | Python |
 | 973 | [K Closest Points to Origin](LeetCode/Medium/0973-k-closest-points-to-origin/) | Unknown | Python |
+| 974 | [Subarray Sums Divisible by K](LeetCode/Medium/0974-subarray-sums-divisible-by-k/) | Unknown | Python |
 | 1003 | [Check If Word Is Valid After Substitutions](LeetCode/Medium/1003-check-if-word-is-valid-after-substitutions/) | Unknown | Python |
 | 1004 | [Max Consecutive Ones Iii](1004-max-consecutive-ones-iii/) | Unknown | Python |
 | 1006 | [Clumsy Factorial](LeetCode/Medium/1006-clumsy-factorial/) | Unknown | Python |
@@ -263,6 +264,7 @@
 | 1201 | [Ugly Number Iii](LeetCode/Medium/1201-ugly-number-iii/) | Unknown | Python |
 | 1202 | [Smallest String With Swaps](LeetCode/Medium/1202-smallest-string-with-swaps/) | Unknown | Python |
 | 1203 | [Sort Items by Groups Respecting Dependencies](LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Unknown | Python |
+| 1208 | [Get Equal Substrings Within Budget](LeetCode/Medium/1208-get-equal-substrings-within-budget/) | Unknown | Python |
 | 1221 | [Split a String in Balanced Strings](LeetCode/Easy/1221-split-a-string-in-balanced-strings/) | Unknown | Python |
 | 1254 | [Number of Closed Islands](LeetCode/Medium/1254-number-of-closed-islands/) | Unknown | Python |
 | 1267 | [Count Servers That Communicate](1267-count-servers-that-communicate/) | Unknown | Python |
