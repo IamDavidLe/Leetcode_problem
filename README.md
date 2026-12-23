@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 398 solved — 152 Easy · 218 Medium · 28 Hard
+**Public stats:** 399 solved — 152 Easy · 218 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 377**
+**Solutions in this repository: 378**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -315,6 +315,7 @@
 | 2144 | [Minimum Cost of Buying Candies With Discount](LeetCode/Easy/2144-minimum-cost-of-buying-candies-with-discount/) | Unknown | Python |
 | 2243 | [Calculate Digit Sum of a String](LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Unknown | Python |
 | 2256 | [Minimum Average Difference](LeetCode/Medium/2256-minimum-average-difference/) | Unknown | Python |
+| 2262 | [Total Appeal of a String](LeetCode/Hard/2262-total-appeal-of-a-string/) | Unknown | Python |
 | 2265 | [Count Nodes Equal To Average Of Subtree](LeetCode/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium | Python |
 | 2267 | [Check If There Is a Valid Parentheses String Path](LeetCode/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Unknown | Python |
 | 2295 | [Replace Elements in an Array](LeetCode/Medium/2295-replace-elements-in-an-array/) | Unknown | Python |
