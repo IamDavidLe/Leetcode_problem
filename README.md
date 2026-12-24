@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 399 solved — 152 Easy · 218 Medium · 29 Hard
+**Public stats:** 401 solved — 152 Easy · 220 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 378**
+**Solutions in this repository: 380**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -195,6 +195,7 @@
 | 524 | [Longest Word in Dictionary Through Deleting](LeetCode/Medium/0524-longest-word-in-dictionary-through-deleting/) | Unknown | Python |
 | 525 | [Contiguous Array](LeetCode/Medium/0525-contiguous-array/) | Unknown | Python |
 | 532 | [K Diff Pairs in an Array](LeetCode/Medium/0532-k-diff-pairs-in-an-array/) | Unknown | Python |
+| 540 | [Single Element in a Sorted Array](LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Unknown | Python |
 | 541 | [Reverse String Ii](LeetCode/Easy/0541-reverse-string-ii/) | Unknown | Python |
 | 557 | [Reverse Words in a String Iii](LeetCode/Easy/0557-reverse-words-in-a-string-iii/) | Unknown | Python |
 | 559 | [Maximum Depth of N Ary Tree](0559-maximum-depth-of-n-ary-tree/) | Unknown | Python |
@@ -206,6 +207,7 @@
 | 594 | [Longest Harmonious Subsequence](LeetCode/Easy/0594-longest-harmonious-subsequence/) | Unknown | Python |
 | 599 | [Minimum Index Sum of Two Lists](LeetCode/Easy/0599-minimum-index-sum-of-two-lists/) | Unknown | Python |
 | 611 | [Valid Triangle Number](LeetCode/Medium/0611-valid-triangle-number/) | Unknown | Python |
+| 633 | [Sum of Square Numbers](LeetCode/Medium/0633-sum-of-square-numbers/) | Unknown | Python |
 | 645 | [Set Mismatch](LeetCode/Easy/0645-set-mismatch/) | Unknown | Python |
 | 646 | [Maximum Length of Pair Chain](LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Unknown | Python |
 | 658 | [Find K Closest Elements](LeetCode/Medium/0658-find-k-closest-elements/) | Unknown | Python |
