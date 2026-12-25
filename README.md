@@ -835,6 +835,7 @@ git push
 | [0231-power-of-two](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0264-ugly-number-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0367-valid-perfect-square/) | Easy |
 | [0372-super-pow](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
@@ -1519,6 +1520,7 @@ git push
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
