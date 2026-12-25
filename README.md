@@ -501,6 +501,7 @@ git push
 | [0697-degree-of-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0697-degree-of-an-array/) | Easy |
 | [0704-binary-search](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0713-subarray-product-less-than-k/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0720-longest-word-in-dictionary/) | Medium |
 | [0724-find-pivot-index](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -695,6 +696,7 @@ git push
 | [0599-minimum-index-sum-of-two-lists](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0720-longest-word-in-dictionary/) | Medium |
 | [0767-reorganize-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0767-reorganize-string/) | Medium |
 | [0791-custom-sort-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0791-custom-sort-string/) | Medium |
 | [0819-most-common-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0819-most-common-word/) | Easy |
@@ -925,6 +927,7 @@ git push
 | [0645-set-mismatch](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
 | [0697-degree-of-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0697-degree-of-an-array/) | Easy |
+| [0720-longest-word-in-dictionary](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0720-longest-word-in-dictionary/) | Medium |
 | [0767-reorganize-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0767-reorganize-string/) | Medium |
 | [0791-custom-sort-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0791-custom-sort-string/) | Medium |
 | [0819-most-common-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0819-most-common-word/) | Easy |
@@ -1074,6 +1077,7 @@ git push
 | [0646-maximum-length-of-pair-chain](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0720-longest-word-in-dictionary/) | Medium |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0767-reorganize-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0767-reorganize-string/) | Medium |
 | [0769-max-chunks-to-make-sorted](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0769-max-chunks-to-make-sorted/) | Medium |
@@ -1147,6 +1151,7 @@ git push
 | [0014-longest-common-prefix](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0014-longest-common-prefix/) | Easy |
 | [0386-lexicographical-numbers](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0386-lexicographical-numbers/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0720-longest-word-in-dictionary/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
