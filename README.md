@@ -505,6 +505,7 @@ git push
 | [0739-daily-temperatures](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0769-max-chunks-to-make-sorted](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0769-max-chunks-to-make-sorted/) | Medium |
 | [0819-most-common-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0819-most-common-word/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0821-shortest-distance-to-a-character/) | Easy |
@@ -1073,6 +1074,7 @@ git push
 | [0646-maximum-length-of-pair-chain](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0692-top-k-frequent-words/) | Medium |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0767-reorganize-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0767-reorganize-string/) | Medium |
 | [0769-max-chunks-to-make-sorted](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0769-max-chunks-to-make-sorted/) | Medium |
 | [0791-custom-sort-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0791-custom-sort-string/) | Medium |
