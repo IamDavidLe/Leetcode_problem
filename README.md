@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 401 solved — 152 Easy · 220 Medium · 29 Hard
+**Public stats:** 403 solved — 152 Easy · 222 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 380**
+**Solutions in this repository: 382**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -145,6 +145,7 @@
 | 301 | [Remove Invalid Parentheses](LeetCode/Hard/0301-remove-invalid-parentheses/) | Unknown | Python |
 | 309 | [Best Time to Buy and Sell Stock With Cooldown](0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Unknown | Python |
 | 316 | [Remove Duplicate Letters](LeetCode/Medium/0316-remove-duplicate-letters/) | Unknown | Python |
+| 319 | [Bulb Switcher](LeetCode/Medium/0319-bulb-switcher/) | Unknown | Python |
 | 322 | [Coin Change](LeetCode/Medium/0322-coin-change/) | Medium | Python |
 | 344 | [Reverse String](LeetCode/Easy/0344-reverse-string/) | Unknown | Python |
 | 345 | [Reverse Vowels of a String](LeetCode/Easy/0345-reverse-vowels-of-a-string/) | Unknown | Python |
@@ -211,6 +212,7 @@
 | 645 | [Set Mismatch](LeetCode/Easy/0645-set-mismatch/) | Unknown | Python |
 | 646 | [Maximum Length of Pair Chain](LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Unknown | Python |
 | 658 | [Find K Closest Elements](LeetCode/Medium/0658-find-k-closest-elements/) | Unknown | Python |
+| 672 | [Bulb Switcher Ii](LeetCode/Medium/0672-bulb-switcher-ii/) | Unknown | Python |
 | 678 | [Valid Parenthesis String](LeetCode/Medium/0678-valid-parenthesis-string/) | Unknown | Python |
 | 692 | [Top K Frequent Words](LeetCode/Medium/0692-top-k-frequent-words/) | Unknown | Python |
 | 697 | [Degree of an Array](LeetCode/Easy/0697-degree-of-an-array/) | Unknown | Python |
