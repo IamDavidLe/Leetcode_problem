@@ -646,6 +646,7 @@ git push
 | [0922-sort-array-by-parity-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0922-sort-array-by-parity-ii/) | Easy |
 | [0925-long-pressed-name](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0925-long-pressed-name/) | Easy |
 | [0962-maximum-width-ramp](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/0962-maximum-width-ramp/) | Medium |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -867,6 +868,7 @@ git push
 | [1006-clumsy-factorial](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1006-clumsy-factorial/) | Medium |
 | [1025-divisor-game](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1399-count-largest-group](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1399-count-largest-group/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -1006,6 +1008,7 @@ git push
 | [0888-fair-candy-swap](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0888-fair-candy-swap/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -1418,6 +1421,7 @@ git push
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0374-guess-number-higher-or-lower/) | Easy |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
