@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 403 solved — 152 Easy · 222 Medium · 29 Hard
+**Public stats:** 406 solved — 153 Easy · 224 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 382**
+**Solutions in this repository: 385**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -187,6 +187,7 @@
 | 485 | [Max Consecutive Ones](LeetCode/Easy/0485-max-consecutive-ones/) | Unknown | Python |
 | 486 | [Predict the Winner](0486-predict-the-winner/) | Unknown | Python |
 | 491 | [Non Decreasing Subsequences](LeetCode/Medium/0491-non-decreasing-subsequences/) | Unknown | Python |
+| 494 | [Target Sum](LeetCode/Medium/0494-target-sum/) | Unknown | Python |
 | 496 | [Next Greater Element I](LeetCode/Easy/0496-next-greater-element-i/) | Unknown | Python |
 | 500 | [Keyboard Row](LeetCode/Easy/0500-keyboard-row/) | Unknown | Python |
 | 506 | [Relative Ranks](LeetCode/Easy/0506-relative-ranks/) | Unknown | Python |
@@ -217,10 +218,12 @@
 | 692 | [Top K Frequent Words](LeetCode/Medium/0692-top-k-frequent-words/) | Unknown | Python |
 | 697 | [Degree of an Array](LeetCode/Easy/0697-degree-of-an-array/) | Unknown | Python |
 | 704 | [Binary Search](LeetCode/Easy/0704-binary-search/) | Unknown | Python |
+| 720 | [Longest Word in Dictionary](LeetCode/Medium/0720-longest-word-in-dictionary/) | Unknown | Python |
 | 724 | [Find Pivot Index](LeetCode/Easy/0724-find-pivot-index/) | Unknown | Python |
 | 739 | [Daily Temperatures](LeetCode/Medium/0739-daily-temperatures/) | Unknown | Python |
 | 744 | [Find Smallest Letter Greater Than Target](LeetCode/Easy/0744-find-smallest-letter-greater-than-target/) | Unknown | Python |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Unknown | Python |
+| 747 | [Largest Number at Least Twice of Others](LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Unknown | Python |
 | 767 | [Reorganize String](LeetCode/Medium/0767-reorganize-string/) | Unknown | Python |
 | 769 | [Max Chunks to Make Sorted](LeetCode/Medium/0769-max-chunks-to-make-sorted/) | Unknown | Python |
 | 791 | [Custom Sort String](LeetCode/Medium/0791-custom-sort-string/) | Unknown | Python |
