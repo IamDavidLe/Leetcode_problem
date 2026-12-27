@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 408 solved — 153 Easy · 226 Medium · 29 Hard
+**Public stats:** 410 solved — 154 Easy · 227 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 387**
+**Solutions in this repository: 388**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -390,6 +390,7 @@
 | 3882 | [Minimum Xor Path in a Grid](LeetCode/Medium/3882-minimum-xor-path-in-a-grid/) | Unknown | Python |
 | 3884 | [First Matching Character From Both Ends](LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Unknown | Python |
 | 3886 | [Sum of Sortable Integers](LeetCode/Hard/3886-sum-of-sortable-integers/) | Unknown | Python |
+| 3894 | [Traffic Signal Color](LeetCode/Easy/3894-traffic-signal-color/) | Unknown | Python |
 | 3903 | [Smallest Stable Index I](LeetCode/Easy/3903-smallest-stable-index-i/) | Easy | Python |
 | 3904 | [Smallest Stable Index Ii](LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium | Python |
 | 3934 | [Smallest Unique Subarray](LeetCode/Hard/3934-smallest-unique-subarray/) | Unknown | Python |
