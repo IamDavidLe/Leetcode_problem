@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 406 solved — 153 Easy · 224 Medium · 29 Hard
+**Public stats:** 408 solved — 153 Easy · 226 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 385**
+**Solutions in this repository: 387**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -273,8 +273,10 @@
 | 1203 | [Sort Items by Groups Respecting Dependencies](LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Unknown | Python |
 | 1208 | [Get Equal Substrings Within Budget](LeetCode/Medium/1208-get-equal-substrings-within-budget/) | Unknown | Python |
 | 1221 | [Split a String in Balanced Strings](LeetCode/Easy/1221-split-a-string-in-balanced-strings/) | Unknown | Python |
+| 1237 | [Find Positive Integer Solution for a Given Equation](LeetCode/Medium/1237-find-positive-integer-solution-for-a-given-equation/) | Unknown | Python |
 | 1254 | [Number of Closed Islands](LeetCode/Medium/1254-number-of-closed-islands/) | Unknown | Python |
 | 1267 | [Count Servers That Communicate](1267-count-servers-that-communicate/) | Unknown | Python |
+| 1268 | [Search Suggestions System](LeetCode/Medium/1268-search-suggestions-system/) | Unknown | Python |
 | 1288 | [Remove Covered Intervals](LeetCode/Medium/1288-remove-covered-intervals/) | Unknown | Python |
 | 1291 | [Sequential Digits](LeetCode/Medium/1291-sequential-digits/) | Unknown | Python |
 | 1299 | [Replace Elements With Greatest Element on Right Side](LeetCode/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Unknown | Python |
