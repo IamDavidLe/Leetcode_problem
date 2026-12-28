@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 410 solved — 154 Easy · 227 Medium · 29 Hard
+**Public stats:** 411 solved — 154 Easy · 228 Medium · 29 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 388**
+**Solutions in this repository: 389**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -397,6 +397,7 @@
 | 3942 | [Minimum Operations to Sort a Permutation](LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Unknown | Python |
 | 3946 | [Maximum Number of Items From Sale I](LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Unknown | Python |
 | 3963 | [Create Grid With Exactly One Path](LeetCode/Easy/3963-create-grid-with-exactly-one-path/) | Unknown | Python |
+| 3964 | [Minimum Lights to Illuminate a Road](LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Unknown | Python |
 | 3970 | [Shortest Path With at Most K Consecutive Identical Characters](LeetCode/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Unknown | Python |
 | 3983 | [Subsequence After One Replacement](LeetCode/Medium/3983-subsequence-after-one-replacement/) | Unknown | Python |
 | 4080 | [Smallest Missing Multiple of K](LeetCode/Easy/4080-smallest-missing-multiple-of-k/) | Easy | Python |
