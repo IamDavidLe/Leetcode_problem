@@ -35,20 +35,37 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate solution documentation and progress index
+      # LeetHub pushes several commits within seconds, so the commit that
+      # started this run is often no longer the branch tip. Generate from the
+      # latest tip, and start over if another push lands in the meantime.
+      # Regenerating avoids merge conflicts in README.md.
+      - name: Generate and push documentation and progress index
         env:
           LEETCODE_USERNAME: JiaPark
-        run: python .github/scripts/process_leetcode.py
-
-      - name: Commit generated files
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
 
-          if git diff --cached --quiet; then
-            echo "No generated changes to commit"
-          else
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$BRANCH"
+            git reset --hard FETCH_HEAD
+            python .github/scripts/process_leetcode.py
+            git add -A
+
+            if git diff --cached --quiet; then
+              echo "No generated changes to commit"
+              exit 0
+            fi
+
             git commit -m "chore: update LeetCode progress"
-            git push
-          fi
+            if git push origin "HEAD:refs/heads/$BRANCH"; then
+              exit 0
+            fi
+
+            echo "Push attempt $attempt failed; retrying from the latest $BRANCH"
+            sleep $((attempt * 2))
+          done
+
+          echo "::error::Could not push generated files after 5 attempts"
+          exit 1
