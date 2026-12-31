@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 416 solved — 158 Easy · 228 Medium · 30 Hard
+**Public stats:** 417 solved — 159 Easy · 228 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 391**
+**Solutions in this repository: 419**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -66,6 +66,7 @@
 | 70 | [Climbing Stairs](LeetCode/Easy/0070-climbing-stairs/) | Unknown | Python |
 | 72 | [Edit Distance](LeetCode/Medium/0072-edit-distance/) | Unknown | Python |
 | 74 | [Search a 2d Matrix](LeetCode/Medium/0074-search-a-2d-matrix/) | Unknown | Python |
+| 75 | [Sort Colors](LeetCode/Medium/0075-sort-colors/) | Medium | Python |
 | 77 | [Combinations](LeetCode/Medium/0077-combinations/) | Unknown | Python |
 | 78 | [Subsets](LeetCode/Medium/0078-subsets/) | Unknown | Python |
 | 79 | [Word Search](LeetCode/Medium/0079-word-search/) | Medium | Python |
@@ -90,6 +91,7 @@
 | 116 | [Populating Next Right Pointers In Each Node](LeetCode/Medium/0116-populating-next-right-pointers-in-each-node/) | Medium | Python |
 | 118 | [Pascals Triangle](LeetCode/Easy/0118-pascals-triangle/) | Easy | Python |
 | 119 | [Pascals Triangle Ii](LeetCode/Easy/0119-pascals-triangle-ii/) | Unknown | Python |
+| 120 | [Triangle](LeetCode/Medium/0120-triangle/) | Medium | Python |
 | 121 | [Best Time to Buy and Sell Stock](LeetCode/Easy/0121-best-time-to-buy-and-sell-stock/) | Unknown | Python |
 | 122 | [Best Time to Buy and Sell Stock Ii](0122-best-time-to-buy-and-sell-stock-ii/) | Unknown | Python |
 | 125 | [Valid Palindrome](LeetCode/Easy/0125-valid-palindrome/) | Unknown | Python |
@@ -122,9 +124,11 @@
 | 205 | [Isomorphic Strings](LeetCode/Easy/0205-isomorphic-strings/) | Unknown | Python |
 | 209 | [Minimum Size Subarray Sum](LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium | Python |
 | 213 | [House Robber Ii](LeetCode/Medium/0213-house-robber-ii/) | Medium | Python |
+| 215 | [Kth Largest Element in an Array](LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium | Python |
 | 217 | [Contains Duplicate](LeetCode/Easy/0217-contains-duplicate/) | Unknown | Python |
 | 219 | [Contains Duplicate Ii](LeetCode/Easy/0219-contains-duplicate-ii/) | Unknown | Python |
 | 226 | [Invert Binary Tree](LeetCode/Easy/0226-invert-binary-tree/) | Easy | Python |
+| 229 | [Majority Element II](LeetCode/Medium/0229-majority-element-ii/) | Medium | Python |
 | 230 | [Kth Smallest Element In A Bst](LeetCode/Medium/0230-kth-smallest-element-in-a-bst/) | Medium | Python |
 | 231 | [Power of Two](LeetCode/Easy/0231-power-of-two/) | Unknown | Python |
 | 235 | [Lowest Common Ancestor Of A Binary Search Tree](LeetCode/Medium/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Python |
@@ -134,6 +138,7 @@
 | 260 | [Single Number Iii](LeetCode/Medium/0260-single-number-iii/) | Unknown | Python |
 | 264 | [Ugly Number Ii](LeetCode/Medium/0264-ugly-number-ii/) | Unknown | Python |
 | 268 | [Missing Number](LeetCode/Easy/0268-missing-number/) | Unknown | Python |
+| 274 | [H-Index](LeetCode/Medium/0274-h-index/) | Medium | Python |
 | 275 | [H Index Ii](LeetCode/Medium/0275-h-index-ii/) | Unknown | Python |
 | 278 | [First Bad Version](LeetCode/Easy/0278-first-bad-version/) | Unknown | Python |
 | 279 | [Perfect Squares](LeetCode/Medium/0279-perfect-squares/) | Medium | Python |
@@ -151,7 +156,9 @@
 | 345 | [Reverse Vowels of a String](LeetCode/Easy/0345-reverse-vowels-of-a-string/) | Unknown | Python |
 | 347 | [Top K Frequent Elements](LeetCode/Medium/0347-top-k-frequent-elements/) | Unknown | Python |
 | 349 | [Intersection of Two Arrays](LeetCode/Easy/0349-intersection-of-two-arrays/) | Unknown | Python |
+| 350 | [Intersection of Two Arrays II](LeetCode/Easy/0350-intersection-of-two-arrays-ii/) | Easy | Python |
 | 367 | [Valid Perfect Square](LeetCode/Easy/0367-valid-perfect-square/) | Unknown | Python |
+| 368 | [Largest Divisible Subset](LeetCode/Medium/0368-largest-divisible-subset/) | Medium | Python |
 | 372 | [Super Pow](LeetCode/Medium/0372-super-pow/) | Unknown | Python |
 | 373 | [Find K Pairs With Smallest Sums](LeetCode/Medium/0373-find-k-pairs-with-smallest-sums/) | Unknown | Python |
 | 374 | [Guess Number Higher or Lower](LeetCode/Easy/0374-guess-number-higher-or-lower/) | Unknown | Python |
@@ -161,6 +168,7 @@
 | 387 | [First Unique Character in a String](LeetCode/Easy/0387-first-unique-character-in-a-string/) | Unknown | Python |
 | 389 | [Find the Difference](LeetCode/Easy/0389-find-the-difference/) | Unknown | Python |
 | 392 | [Is Subsequence](LeetCode/Easy/0392-is-subsequence/) | Unknown | Python |
+| 395 | [Longest Substring with At Least K Repeating Characters](LeetCode/Medium/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium | Python |
 | 406 | [Queue Reconstruction by Height](LeetCode/Medium/0406-queue-reconstruction-by-height/) | Unknown | Python |
 | 409 | [Longest Palindrome](LeetCode/Easy/0409-longest-palindrome/) | Unknown | Python |
 | 412 | [Fizz Buzz](LeetCode/Easy/0412-fizz-buzz/) | Unknown | Python |
@@ -170,6 +178,7 @@
 | 416 | [Partition Equal Subset Sum](LeetCode/Medium/0416-partition-equal-subset-sum/) | Medium | Python |
 | 417 | [Pacific Atlantic Water Flow](LeetCode/Medium/0417-pacific-atlantic-water-flow/) | Unknown | Python |
 | 424 | [Longest Repeating Character Replacement](LeetCode/Medium/0424-longest-repeating-character-replacement/) | Unknown | Python |
+| 434 | [Number of Segments in a String](LeetCode/Easy/0434-number-of-segments-in-a-string/) | Easy | Python |
 | 435 | [Non Overlapping Intervals](LeetCode/Medium/0435-non-overlapping-intervals/) | Unknown | Python |
 | 436 | [Find Right Interval](LeetCode/Medium/0436-find-right-interval/) | Unknown | Python |
 | 438 | [Find All Anagrams in a String](LeetCode/Medium/0438-find-all-anagrams-in-a-string/) | Unknown | Python |
@@ -193,12 +202,15 @@
 | 506 | [Relative Ranks](LeetCode/Easy/0506-relative-ranks/) | Unknown | Python |
 | 509 | [Fibonacci Number](0509-fibonacci-number/) | Unknown | Python |
 | 515 | [Find Largest Value in Each Tree Row](LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Unknown | Python |
+| 516 | [Longest Palindromic Subsequence](LeetCode/Medium/0516-longest-palindromic-subsequence/) | Medium | Python |
 | 523 | [Continuous Subarray Sum](LeetCode/Medium/0523-continuous-subarray-sum/) | Unknown | Python |
 | 524 | [Longest Word in Dictionary Through Deleting](LeetCode/Medium/0524-longest-word-in-dictionary-through-deleting/) | Unknown | Python |
 | 525 | [Contiguous Array](LeetCode/Medium/0525-contiguous-array/) | Unknown | Python |
+| 530 | [Minimum Absolute Difference in BST](LeetCode/Easy/0530-minimum-absolute-difference-in-bst/) | Easy | Python |
 | 532 | [K Diff Pairs in an Array](LeetCode/Medium/0532-k-diff-pairs-in-an-array/) | Unknown | Python |
 | 540 | [Single Element in a Sorted Array](LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Unknown | Python |
 | 541 | [Reverse String Ii](LeetCode/Easy/0541-reverse-string-ii/) | Unknown | Python |
+| 543 | [Diameter of Binary Tree](LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy | Python |
 | 557 | [Reverse Words in a String Iii](LeetCode/Easy/0557-reverse-words-in-a-string-iii/) | Unknown | Python |
 | 559 | [Maximum Depth of N Ary Tree](0559-maximum-depth-of-n-ary-tree/) | Unknown | Python |
 | 560 | [Subarray Sum Equals K](LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium | Python |
@@ -209,6 +221,7 @@
 | 594 | [Longest Harmonious Subsequence](LeetCode/Easy/0594-longest-harmonious-subsequence/) | Unknown | Python |
 | 599 | [Minimum Index Sum of Two Lists](LeetCode/Easy/0599-minimum-index-sum-of-two-lists/) | Unknown | Python |
 | 611 | [Valid Triangle Number](LeetCode/Medium/0611-valid-triangle-number/) | Unknown | Python |
+| 628 | [Maximum Product of Three Numbers](LeetCode/Easy/0628-maximum-product-of-three-numbers/) | Easy | Python |
 | 633 | [Sum of Square Numbers](LeetCode/Medium/0633-sum-of-square-numbers/) | Unknown | Python |
 | 645 | [Set Mismatch](LeetCode/Easy/0645-set-mismatch/) | Unknown | Python |
 | 646 | [Maximum Length of Pair Chain](LeetCode/Medium/0646-maximum-length-of-pair-chain/) | Unknown | Python |
@@ -218,6 +231,7 @@
 | 692 | [Top K Frequent Words](LeetCode/Medium/0692-top-k-frequent-words/) | Unknown | Python |
 | 697 | [Degree of an Array](LeetCode/Easy/0697-degree-of-an-array/) | Unknown | Python |
 | 704 | [Binary Search](LeetCode/Easy/0704-binary-search/) | Unknown | Python |
+| 713 | [Subarray Product Less Than K](LeetCode/Medium/0713-subarray-product-less-than-k/) | Medium | Python |
 | 720 | [Longest Word in Dictionary](LeetCode/Medium/0720-longest-word-in-dictionary/) | Unknown | Python |
 | 724 | [Find Pivot Index](LeetCode/Easy/0724-find-pivot-index/) | Unknown | Python |
 | 739 | [Daily Temperatures](LeetCode/Medium/0739-daily-temperatures/) | Unknown | Python |
@@ -226,6 +240,7 @@
 | 747 | [Largest Number at Least Twice of Others](LeetCode/Easy/0747-largest-number-at-least-twice-of-others/) | Unknown | Python |
 | 767 | [Reorganize String](LeetCode/Medium/0767-reorganize-string/) | Unknown | Python |
 | 769 | [Max Chunks to Make Sorted](LeetCode/Medium/0769-max-chunks-to-make-sorted/) | Unknown | Python |
+| 786 | [K-th Smallest Prime Fraction](LeetCode/Medium/0786-k-th-smallest-prime-fraction/) | Medium | Python |
 | 791 | [Custom Sort String](LeetCode/Medium/0791-custom-sort-string/) | Unknown | Python |
 | 819 | [Most Common Word](LeetCode/Easy/0819-most-common-word/) | Unknown | Python |
 | 821 | [Shortest Distance to a Character](LeetCode/Easy/0821-shortest-distance-to-a-character/) | Unknown | Python |
@@ -256,6 +271,7 @@
 | 1006 | [Clumsy Factorial](LeetCode/Medium/1006-clumsy-factorial/) | Unknown | Python |
 | 1021 | [Remove Outermost Parentheses](LeetCode/Easy/1021-remove-outermost-parentheses/) | Unknown | Python |
 | 1025 | [Divisor Game](LeetCode/Easy/1025-divisor-game/) | Unknown | Python |
+| 1046 | [Last Stone Weight](LeetCode/Easy/1046-last-stone-weight/) | Easy | Python |
 | 1047 | [Remove All Adjacent Duplicates in String](LeetCode/Easy/1047-remove-all-adjacent-duplicates-in-string/) | Unknown | Python |
 | 1054 | [Distant Barcodes](LeetCode/Medium/1054-distant-barcodes/) | Unknown | Python |
 | 1072 | [Flip Columns For Maximum Number Of Equal Rows](LeetCode/Medium/1072-flip-columns-for-maximum-number-of-equal-rows/) | Medium | Python |
@@ -263,6 +279,7 @@
 | 1094 | [Car Pooling](LeetCode/Medium/1094-car-pooling/) | Unknown | Python |
 | 1096 | [Brace Expansion Ii](LeetCode/Hard/1096-brace-expansion-ii/) | Unknown | Python |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](LeetCode/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Unknown | Python |
+| 1124 | [Longest Well-Performing Interval](LeetCode/Medium/1124-longest-well-performing-interval/) | Medium | Python |
 | 1128 | [Number of Equivalent Domino Pairs](1128-number-of-equivalent-domino-pairs/) | Unknown | Python |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/) | Unknown | Python |
 | 1160 | [Find Words That Can Be Formed by Characters](LeetCode/Easy/1160-find-words-that-can-be-formed-by-characters/) | Unknown | Python |
@@ -277,6 +294,7 @@
 | 1254 | [Number of Closed Islands](LeetCode/Medium/1254-number-of-closed-islands/) | Unknown | Python |
 | 1267 | [Count Servers That Communicate](1267-count-servers-that-communicate/) | Unknown | Python |
 | 1268 | [Search Suggestions System](LeetCode/Medium/1268-search-suggestions-system/) | Unknown | Python |
+| 1283 | [Find the Smallest Divisor Given a Threshold](LeetCode/Medium/1283-find-the-smallest-divisor-given-a-threshold/) | Medium | Python |
 | 1288 | [Remove Covered Intervals](LeetCode/Medium/1288-remove-covered-intervals/) | Unknown | Python |
 | 1291 | [Sequential Digits](LeetCode/Medium/1291-sequential-digits/) | Unknown | Python |
 | 1299 | [Replace Elements With Greatest Element on Right Side](LeetCode/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Unknown | Python |
@@ -302,6 +320,7 @@
 | 1621 | [Number of Sets of K Non Overlapping Line Segments](LeetCode/Medium/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Unknown | Python |
 | 1658 | [Minimum Operations to Reduce X to Zero](LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Unknown | Python |
 | 1768 | [Merge Strings Alternately](LeetCode/Easy/1768-merge-strings-alternately/) | Unknown | Python |
+| 1791 | [Find Center of Star Graph](LeetCode/Easy/1791-find-center-of-star-graph/) | Easy | Python |
 | 1807 | [Evaluate the Bracket Pairs of a String](LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Unknown | Python |
 | 1844 | [Replace All Digits With Characters](1844-replace-all-digits-with-characters/) | Unknown | Python |
 | 1846 | [Maximum Element After Decreasing and Rearranging](LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Unknown | Python |
@@ -312,6 +331,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Unknown | Python |
 | 1992 | [Find All Groups of Farmland](LeetCode/Medium/1992-find-all-groups-of-farmland/) | Unknown | Python |
 | 2022 | [Convert 1d Array Into 2d Array](LeetCode/Easy/2022-convert-1d-array-into-2d-array/) | Unknown | Python |
+| 2053 | [Kth Distinct String in an Array](LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy | Python |
 | 2058 | [Find The Minimum And Maximum Number Of Nodes Between Critical Points](LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium | Python |
 | 2060 | [Check If an Original String Exists Given Two Encoded Strings](LeetCode/Hard/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Unknown | Python |
 | 2076 | [Process Restricted Friend Requests](LeetCode/Hard/2076-process-restricted-friend-requests/) | Unknown | Python |
@@ -320,6 +340,7 @@
 | 2089 | [Find Target Indices After Sorting Array](LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Unknown | Python |
 | 2091 | [Removing Minimum and Maximum From Array](LeetCode/Medium/2091-removing-minimum-and-maximum-from-array/) | Unknown | Python |
 | 2097 | [Valid Arrangement of Pairs](LeetCode/Hard/2097-valid-arrangement-of-pairs/) | Unknown | Python |
+| 2104 | [Sum of Subarray Ranges](LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium | Python |
 | 2124 | [Check If All as Appears Before All Bs](LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Unknown | Python |
 | 2144 | [Minimum Cost of Buying Candies With Discount](LeetCode/Easy/2144-minimum-cost-of-buying-candies-with-discount/) | Unknown | Python |
 | 2243 | [Calculate Digit Sum of a String](LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Unknown | Python |
@@ -340,9 +361,11 @@
 | 2913 | [Subarrays Distinct Element Sum of Squares I](LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Unknown | Python |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Unknown | Python |
 | 2916 | [Subarrays Distinct Element Sum of Squares Ii](LeetCode/Hard/2916-subarrays-distinct-element-sum-of-squares-ii/) | Unknown | Python |
+| 2951 | [Find the Peaks](LeetCode/Easy/2951-find-the-peaks/) | Easy | Python |
 | 2958 | [Length of Longest Subarray With at Most K Frequency](LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Unknown | Python |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Unknown | Python |
 | 3014 | [Minimum Number of Pushes to Type Word I](LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Unknown | Python |
+| 3016 | [Minimum Number of Pushes to Type Word II](LeetCode/Medium/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium | Python |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Unknown | Python |
 | 3090 | [Maximum Length Substring With Two Occurrences](LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences/) | Unknown | Python |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Unknown | Python |
@@ -364,6 +387,7 @@
 | 3517 | [Smallest Palindromic Rearrangement I](LeetCode/Medium/3517-smallest-palindromic-rearrangement-i/) | Unknown | Python |
 | 3524 | [Find X Value of Array I](LeetCode/Medium/3524-find-x-value-of-array-i/) | Unknown | Python |
 | 3525 | [Find X Value of Array Ii](LeetCode/Hard/3525-find-x-value-of-array-ii/) | Unknown | Python |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](LeetCode/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard | Python |
 | 3536 | [Maximum Product of Two Digits](LeetCode/Easy/3536-maximum-product-of-two-digits/) | Unknown | Python |
 | 3545 | [Minimum Deletions for at Most K Distinct Characters](LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Unknown | Python |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Unknown | Python |
@@ -373,6 +397,7 @@
 | 3622 | [Check Divisibility by Digit Sum and Product](LeetCode/Easy/3622-check-divisibility-by-digit-sum-and-product/) | Unknown | Python |
 | 3644 | [Maximum K to Sort a Permutation](LeetCode/Medium/3644-maximum-k-to-sort-a-permutation/) | Unknown | Python |
 | 3665 | [Twisted Mirror Path Count](LeetCode/Medium/3665-twisted-mirror-path-count/) | Unknown | Python |
+| 3689 | [Maximum Total Subarray Value I](LeetCode/Medium/3689-maximum-total-subarray-value-i/) | Medium | Python |
 | 3693 | [Climbing Stairs Ii](3693-climbing-stairs-ii/) | Unknown | Python |
 | 3705 | [Find the Largest Almost Missing Integer](LeetCode/Easy/3705-find-the-largest-almost-missing-integer/) | Easy | Python |
 | 3723 | [Maximize Sum of Squares of Digits](LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Unknown | Python |
@@ -380,7 +405,9 @@
 | 3731 | [Find Missing Elements](LeetCode/Easy/3731-find-missing-elements/) | Unknown | Python |
 | 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | Unknown | Python |
 | 3736 | [Minimum Moves to Equal Array Elements Iii](LeetCode/Easy/3736-minimum-moves-to-equal-array-elements-iii/) | Unknown | Python |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Python |
 | 3754 | [Concatenate Non Zero Digits and Multiply by Sum I](LeetCode/Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Unknown | Python |
+| 3789 | [Minimum Cost to Acquire Required Items](LeetCode/Medium/3789-minimum-cost-to-acquire-required-items/) | Medium | Python |
 | 3841 | [Palindromic Path Queries in a Tree](LeetCode/Hard/3841-palindromic-path-queries-in-a-tree/) | Unknown | Python |
 | 3842 | [Toggle Light Bulbs](LeetCode/Easy/3842-toggle-light-bulbs/) | Easy | Python |
 | 3863 | [Minimum Operations to Sort a String](LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Unknown | Python |
@@ -398,6 +425,7 @@
 | 3934 | [Smallest Unique Subarray](LeetCode/Hard/3934-smallest-unique-subarray/) | Unknown | Python |
 | 3942 | [Minimum Operations to Sort a Permutation](LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Unknown | Python |
 | 3946 | [Maximum Number of Items From Sale I](LeetCode/Medium/3946-maximum-number-of-items-from-sale-i/) | Unknown | Python |
+| 3947 | [Maximum Number of Items From Sale II](LeetCode/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium | Python |
 | 3963 | [Create Grid With Exactly One Path](LeetCode/Easy/3963-create-grid-with-exactly-one-path/) | Unknown | Python |
 | 3964 | [Minimum Lights to Illuminate a Road](LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road/) | Unknown | Python |
 | 3970 | [Shortest Path With at Most K Consecutive Identical Characters](LeetCode/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Unknown | Python |
