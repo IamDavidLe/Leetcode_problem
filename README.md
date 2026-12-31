@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 420 solved — 161 Easy · 229 Medium · 30 Hard
+**Public stats:** 421 solved — 162 Easy · 229 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 422**
+**Solutions in this repository: 423**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -358,6 +358,7 @@
 | 2567 | [Minimum Score by Changing Two Elements](LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Unknown | Python |
 | 2739 | [Total Distance Traveled](2739-total-distance-traveled/) | Unknown | Python |
 | 2747 | [Count Zero Request Servers](LeetCode/Medium/2747-count-zero-request-servers/) | Unknown | Python |
+| 2748 | [Number of Beautiful Pairs](2748-number-of-beautiful-pairs/) | Unknown | Python |
 | 2778 | [Sum of Squares of Special Elements](LeetCode/Easy/2778-sum-of-squares-of-special-elements/) | Unknown | Python |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](LeetCode/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Unknown | Python |
 | 2911 | [Minimum Changes to Make K Semi Palindromes](LeetCode/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Unknown | Python |
