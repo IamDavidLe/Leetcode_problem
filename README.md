@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 419 solved — 160 Easy · 229 Medium · 30 Hard
+**Public stats:** 420 solved — 161 Easy · 229 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 421**
+**Solutions in this repository: 422**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -356,6 +356,7 @@
 | 2409 | [Count Days Spent Together](LeetCode/Easy/2409-count-days-spent-together/) | Unknown | Python |
 | 2472 | [Maximum Number Of Non Overlapping Palindrome Substrings](LeetCode/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | Python |
 | 2567 | [Minimum Score by Changing Two Elements](LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Unknown | Python |
+| 2739 | [Total Distance Traveled](2739-total-distance-traveled/) | Unknown | Python |
 | 2747 | [Count Zero Request Servers](LeetCode/Medium/2747-count-zero-request-servers/) | Unknown | Python |
 | 2778 | [Sum of Squares of Special Elements](LeetCode/Easy/2778-sum-of-squares-of-special-elements/) | Unknown | Python |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](LeetCode/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Unknown | Python |
