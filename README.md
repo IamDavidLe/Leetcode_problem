@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 417 solved — 159 Easy · 228 Medium · 30 Hard
+**Public stats:** 418 solved — 160 Easy · 228 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 419**
+**Solutions in this repository: 420**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -310,6 +310,7 @@
 | 1399 | [Count Largest Group](LeetCode/Easy/1399-count-largest-group/) | Unknown | Python |
 | 1401 | [Circle and Rectangle Overlapping](LeetCode/Medium/1401-circle-and-rectangle-overlapping/) | Unknown | Python |
 | 1464 | [Maximum Product of Two Elements in an Array](LeetCode/Easy/1464-maximum-product-of-two-elements-in-an-array/) | Unknown | Python |
+| 1470 | [Shuffle the Array](1470-shuffle-the-array/) | Unknown | Python |
 | 1477 | [Find Two Non Overlapping Sub Arrays Each With Target Sum](LeetCode/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Unknown | Python |
 | 1520 | [Maximum Number of Non Overlapping Substrings](LeetCode/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Unknown | Python |
 | 1524 | [Number of Sub Arrays With Odd Sum](1524-number-of-sub-arrays-with-odd-sum/) | Unknown | Python |
