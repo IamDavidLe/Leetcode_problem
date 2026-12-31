@@ -1,0 +1,8 @@
+{
+  "problem_number": 786,
+  "title": "K-th Smallest Prime Fraction",
+  "slug": "k-th-smallest-prime-fraction",
+  "difficulty": "Medium",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/k-th-smallest-prime-fraction/"
+}

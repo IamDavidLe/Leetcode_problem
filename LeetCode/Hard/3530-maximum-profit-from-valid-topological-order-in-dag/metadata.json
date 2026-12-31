@@ -1,0 +1,8 @@
+{
+  "problem_number": 3530,
+  "title": "Maximum Profit from Valid Topological Order in DAG",
+  "slug": "maximum-profit-from-valid-topological-order-in-dag",
+  "difficulty": "Hard",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/"
+}

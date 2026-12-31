@@ -1,0 +1,8 @@
+{
+  "problem_number": 2053,
+  "title": "Kth Distinct String in an Array",
+  "slug": "kth-distinct-string-in-an-array",
+  "difficulty": "Easy",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
+}

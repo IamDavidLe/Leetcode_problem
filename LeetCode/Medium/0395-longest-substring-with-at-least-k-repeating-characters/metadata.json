@@ -1,0 +1,8 @@
+{
+  "problem_number": 395,
+  "title": "Longest Substring with At Least K Repeating Characters",
+  "slug": "longest-substring-with-at-least-k-repeating-characters",
+  "difficulty": "Medium",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/"
+}

@@ -1,0 +1,8 @@
+{
+  "problem_number": 516,
+  "title": "Longest Palindromic Subsequence",
+  "slug": "longest-palindromic-subsequence",
+  "difficulty": "Medium",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/longest-palindromic-subsequence/"
+}

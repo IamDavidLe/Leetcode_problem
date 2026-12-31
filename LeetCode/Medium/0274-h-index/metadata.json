@@ -1,0 +1,8 @@
+{
+  "problem_number": 274,
+  "title": "H-Index",
+  "slug": "h-index",
+  "difficulty": "Medium",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/h-index/"
+}

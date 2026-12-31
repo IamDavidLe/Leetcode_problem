@@ -1,0 +1,8 @@
+{
+  "problem_number": 713,
+  "title": "Subarray Product Less Than K",
+  "slug": "subarray-product-less-than-k",
+  "difficulty": "Medium",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/subarray-product-less-than-k/"
+}
