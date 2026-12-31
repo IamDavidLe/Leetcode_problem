@@ -600,6 +600,7 @@ git push
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -923,6 +924,7 @@ git push
 | [1979-find-greatest-common-divisor-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2409-count-days-spent-together](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
 | [2739-total-distance-traveled](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2739-total-distance-traveled/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
@@ -1009,6 +1011,7 @@ git push
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
+| [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
@@ -1447,6 +1450,7 @@ git push
 | [1370-increasing-decreasing-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1370-increasing-decreasing-string/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1399-count-largest-group](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1399-count-largest-group/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1522,6 +1526,7 @@ git push
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1201-ugly-number-iii](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
