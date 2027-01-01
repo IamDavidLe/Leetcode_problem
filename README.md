@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 423 solved — 164 Easy · 229 Medium · 30 Hard
+**Public stats:** 424 solved — 164 Easy · 230 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 426**
+**Solutions in this repository: 427**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -377,6 +377,7 @@
 | 3131 | [Find the Integer Added to Array I](LeetCode/Easy/3131-find-the-integer-added-to-array-i/) | Unknown | Python |
 | 3136 | [Valid Word](LeetCode/Easy/3136-valid-word/) | Unknown | Python |
 | 3142 | [Check If Grid Satisfies Conditions](LeetCode/Easy/3142-check-if-grid-satisfies-conditions/) | Unknown | Python |
+| 3144 | [Minimum Substring Partition of Equal Character Frequency](LeetCode/Medium/3144-minimum-substring-partition-of-equal-character-frequency/) | Unknown | Python |
 | 3146 | [Permutation Difference Between Two Strings](LeetCode/Easy/3146-permutation-difference-between-two-strings/) | Unknown | Python |
 | 3150 | [Shortest and Lexicographically Smallest Beautiful String](LeetCode/Medium/3150-shortest-and-lexicographically-smallest-beautiful-string/) | Medium | Python |
 | 3331 | [Find Subtree Sizes After Changes](LeetCode/Medium/3331-find-subtree-sizes-after-changes/) | Unknown | Python |

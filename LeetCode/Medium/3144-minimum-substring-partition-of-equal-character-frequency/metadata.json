@@ -1,0 +1,8 @@
+{
+  "problem_number": 3144,
+  "title": "Minimum Substring Partition of Equal Character Frequency",
+  "slug": "minimum-substring-partition-of-equal-character-frequency",
+  "difficulty": "Unknown",
+  "language": "Python",
+  "leetcode_url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency/"
+}
