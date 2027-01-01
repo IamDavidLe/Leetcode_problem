@@ -8,7 +8,7 @@
 
 ## Repository Progress
 
-**Solutions in this repository: 423**
+**Solutions in this repository: 424**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -140,6 +140,7 @@
 | 268 | [Missing Number](LeetCode/Easy/0268-missing-number/) | Unknown | Python |
 | 274 | [H-Index](LeetCode/Medium/0274-h-index/) | Medium | Python |
 | 275 | [H Index Ii](LeetCode/Medium/0275-h-index-ii/) | Unknown | Python |
+| 278 | [First Bad Version](0278-first-bad-version/) | Unknown | Python |
 | 278 | [First Bad Version](LeetCode/Easy/0278-first-bad-version/) | Unknown | Python |
 | 279 | [Perfect Squares](LeetCode/Medium/0279-perfect-squares/) | Medium | Python |
 | 283 | [Move Zeroes](LeetCode/Easy/0283-move-zeroes/) | Unknown | Python |
