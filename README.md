@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 421 solved — 162 Easy · 229 Medium · 30 Hard
+**Public stats:** 422 solved — 163 Easy · 229 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 424**
+**Solutions in this repository: 425**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -376,6 +376,7 @@
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Unknown | Python |
 | 3131 | [Find the Integer Added to Array I](LeetCode/Easy/3131-find-the-integer-added-to-array-i/) | Unknown | Python |
 | 3136 | [Valid Word](LeetCode/Easy/3136-valid-word/) | Unknown | Python |
+| 3142 | [Check If Grid Satisfies Conditions](LeetCode/Easy/3142-check-if-grid-satisfies-conditions/) | Unknown | Python |
 | 3150 | [Shortest and Lexicographically Smallest Beautiful String](LeetCode/Medium/3150-shortest-and-lexicographically-smallest-beautiful-string/) | Medium | Python |
 | 3331 | [Find Subtree Sizes After Changes](LeetCode/Medium/3331-find-subtree-sizes-after-changes/) | Unknown | Python |
 | 3345 | [Smallest Divisible Digit Product I](LeetCode/Easy/3345-smallest-divisible-digit-product-i/) | Unknown | Python |
