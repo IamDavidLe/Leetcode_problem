@@ -795,6 +795,7 @@ git push
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3136-valid-word](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3136-valid-word/) | Easy |
+| [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3144-minimum-substring-partition-of-equal-character-frequency/) | Medium |
 | [3146-permutation-difference-between-two-strings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3146-permutation-difference-between-two-strings/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3517-smallest-palindromic-rearrangement-i/) | Medium |
@@ -840,6 +841,7 @@ git push
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3144-minimum-substring-partition-of-equal-character-frequency/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3524-find-x-value-of-array-i/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3665-twisted-mirror-path-count/) | Medium |
@@ -1024,6 +1026,7 @@ git push
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3144-minimum-substring-partition-of-equal-character-frequency/) | Medium |
 | [3146-permutation-difference-between-two-strings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/3146-permutation-difference-between-two-strings/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -1459,6 +1462,7 @@ git push
 | [1394-find-lucky-integer-in-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1399-count-largest-group](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1399-count-largest-group/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
+| [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/3144-minimum-substring-partition-of-equal-character-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
