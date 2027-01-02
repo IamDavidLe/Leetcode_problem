@@ -781,6 +781,7 @@ git push
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
@@ -1018,6 +1019,7 @@ git push
 | [1399-count-largest-group](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Easy/1399-count-largest-group/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Hard/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [1796-second-largest-digit-in-a-string](https://github.com/IamDavidLe/Leetcode_problem/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/LearnHowToCode217/Leetcode_problem/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2748-number-of-beautiful-pairs](https://github.com/IamDavidLe/Leetcode_problem/tree/main/2748-number-of-beautiful-pairs/) | Easy |
