@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 425 solved — 165 Easy · 230 Medium · 30 Hard
+**Public stats:** 426 solved — 166 Easy · 230 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 428**
+**Solutions in this repository: 429**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -440,6 +440,7 @@
 | 3970 | [Shortest Path With at Most K Consecutive Identical Characters](LeetCode/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Unknown | Python |
 | 3983 | [Subsequence After One Replacement](LeetCode/Medium/3983-subsequence-after-one-replacement/) | Unknown | Python |
 | 4080 | [Smallest Missing Multiple of K](LeetCode/Easy/4080-smallest-missing-multiple-of-k/) | Easy | Python |
+| 4139 | [Longest Subsequence With Prime Differences I](4139-longest-subsequence-with-prime-differences-i/) | Unknown | Python |
 
 <!-- leetcode-progress:end -->
 
