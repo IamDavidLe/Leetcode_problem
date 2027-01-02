@@ -4,11 +4,11 @@
 ## LeetCode Profile
 
 [JiaPark](https://leetcode.com/u/JiaPark/)
-**Public stats:** 424 solved — 164 Easy · 230 Medium · 30 Hard
+**Public stats:** 425 solved — 165 Easy · 230 Medium · 30 Hard
 
 ## Repository Progress
 
-**Solutions in this repository: 427**
+**Solutions in this repository: 428**
 
 | # | Problem | Difficulty | Language |
 | ---: | --- | --- | --- |
@@ -324,6 +324,7 @@
 | 1658 | [Minimum Operations to Reduce X to Zero](LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Unknown | Python |
 | 1768 | [Merge Strings Alternately](LeetCode/Easy/1768-merge-strings-alternately/) | Unknown | Python |
 | 1791 | [Find Center of Star Graph](LeetCode/Easy/1791-find-center-of-star-graph/) | Easy | Python |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/) | Unknown | Python |
 | 1807 | [Evaluate the Bracket Pairs of a String](LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Unknown | Python |
 | 1844 | [Replace All Digits With Characters](1844-replace-all-digits-with-characters/) | Unknown | Python |
 | 1846 | [Maximum Element After Decreasing and Rearranging](LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Unknown | Python |
